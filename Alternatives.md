@@ -1,6 +1,6 @@
 Here is a list of open-source alternative changelog-generation projects.
 
-1. [https://github.com/piwik/github-changelog-generator](https://github.com/piwik/github-changelog-generator) - just simple list of closed issues 
+1. [https://github.com/piwik/github-changelog-generator](https://github.com/piwik/github-changelog-generator) - simple list of closed issues
     - [example](https://github.com/piwik/github-changelog-generator/blob/master/screenshot.png)
 2. [https://github.com/tschaub/github-changelog](https://github.com/tschaub/github-changelog) - generator based on JS
     - without any links and separation lists 
