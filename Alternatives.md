@@ -1,0 +1,27 @@
+Here is a list of open-source alternative changelog-generation projects.
+
+1. [https://github.com/piwik/github-changelog-generator](https://github.com/piwik/github-changelog-generator) - just simple list of closed issues 
+    - [example](https://github.com/piwik/github-changelog-generator/blob/master/screenshot.png)
+2. [https://github.com/tschaub/github-changelog](https://github.com/tschaub/github-changelog) - generator based on JS
+    - without any links and separation lists 
+    - [example](https://github.com/tschaub/github-changelog/blob/
+
+3. [https://github.com/JakeGinnivan/GitReleaseNotes](https://github.com/JakeGinnivan/GitReleaseNotes)
+    - written on C# - only for Windows!
+    - without oath token (you can't make more that 50 requests to server)
+    - lack of configurations
+    - [example](https://github.com/JakeGinnivan/GitReleaseNotes/blob/master/ReleaseNotes.md)
+
+4. [https://github.com/Particular/GitHubReleaseNotes](https://github.com/Particular/GitHubReleaseNotes) - another generator on C#
+    - Windows only
+    - mandatory strict rules for naming tags and milestones
+    - lack of configurations
+
+4. [https://github.com/walmartlabs/generator-release](https://github.com/walmartlabs/generator-release) - most advanced, looks very similar to mine, but:
+    - without oath token (you can't make more that 50 requests to server)
+    - no label-filtering and sparate lists and other option.
+    - lack of customisation abilites
+    - buggy, missed some issues
+    - [example](https://github.com/walmartlabs/generator-release/blob/master/release-notes.md)
+
+*If you know other projects - feel free to edit this Wiki page!*
