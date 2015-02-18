@@ -6,6 +6,10 @@ Here is a list of open-source alternative changelog-generation projects.
     - without any links and separation lists 
     - [example](https://github.com/tschaub/github-changelog/blob/
 
+
+4. [https://github.com/ariatemplates/git-release-notes](https://github.com/ariatemplates/git-release-notes) - another JS generator
+    - no examples provided
+
 3. [https://github.com/JakeGinnivan/GitReleaseNotes](https://github.com/JakeGinnivan/GitReleaseNotes)
     - written on C# - only for Windows!
     - without oath token (you can't make more that 50 requests to server)
@@ -23,5 +27,6 @@ Here is a list of open-source alternative changelog-generation projects.
     - lack of customisation abilites
     - buggy, missed some issues
     - [example](https://github.com/walmartlabs/generator-release/blob/master/release-notes.md)
+
 
 *If you know other projects - feel free to edit this Wiki page!*
