@@ -4,7 +4,7 @@ Here is a list of open-source alternative changelog-generation projects.
     - [example](https://github.com/piwik/github-changelog-generator/blob/master/screenshot.png)
 2. [https://github.com/tschaub/github-changelog](https://github.com/tschaub/github-changelog) - generator based on JS
     - without any links and separation lists 
-    - [example](https://github.com/tschaub/github-changelog/blob/)
+    - [example](https://github.com/tschaub/github-changelog/blob/master/changelog.md)
 
 
 4. [https://github.com/ariatemplates/git-release-notes](https://github.com/ariatemplates/git-release-notes) - another JS generator
