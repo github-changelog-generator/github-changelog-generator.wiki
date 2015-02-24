@@ -21,12 +21,15 @@ Here is a list of open-source alternative changelog-generation projects.
     - mandatory strict rules for naming tags and milestones
     - lack of configurations
 
-4. [https://github.com/walmartlabs/generator-release](https://github.com/walmartlabs/generator-release) - most advanced, looks very similar to mine, but:
+4. [https://github.com/walmartlabs/generator-release](https://github.com/walmartlabs/generator-release) - looks very similar to mine, but:
     - without oath token (you can't make more that 50 requests to server)
-    - no label-filtering and sparate lists and other option.
-    - lack of customisation abilites
+    - no label-filtering, separate lists of different issues.
+    - lack of customisation abilities
     - buggy, missed some issues
     - [example](https://github.com/walmartlabs/generator-release/blob/master/release-notes.md)
 
+1. [https://github.com/lalitkapoor/github-changes](https://github.com/lalitkapoor/github-changes) - most popular alternative (according github stars)
+    - no label-filtering, separate lists of different issues.
+    - [example](https://github.com/lalitkapoor/github-changes/blob/master/CHANGELOG.md)
 
 *If you know other projects - feel free to edit this Wiki page!*
