@@ -29,6 +29,7 @@ Here is a list of open-source alternative changelog-generation projects.
     - [example](https://github.com/walmartlabs/generator-release/blob/master/release-notes.md)
 
 1. [https://github.com/lalitkapoor/github-changes](https://github.com/lalitkapoor/github-changes) - most popular alternative (according github stars)
+    - no issues support, only pull requests
     - no label-filtering, separate lists of different issues.
     - [example](https://github.com/lalitkapoor/github-changes/blob/master/CHANGELOG.md)
 
