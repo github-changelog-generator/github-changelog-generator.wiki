@@ -1,5 +1,4 @@
-Projects using Github Changelog Generator:
----
+###List of GitHub projects:
 
 - [ActionSheetPicker-3.0](https://github.com/skywinder/ActionSheetPicker-3.0)
 - [BEMSimpleLineGraph](https://github.com/Boris-Em/BEMSimpleLineGraph)
