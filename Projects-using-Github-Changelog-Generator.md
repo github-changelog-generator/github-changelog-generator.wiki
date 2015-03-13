@@ -5,4 +5,5 @@
 - [Seiso](https://github.com/ExpediaDotCom/seiso)
 - [hyperoslo/Form](https://github.com/hyperoslo/Form)
 - [ayanonagon/Parsimmon](https://github.com/ayanonagon/Parsimmon)
+- [jfacorro/clojure-lab](https://github.com/jfacorro/clojure-lab)
 - _Add your project here!_
