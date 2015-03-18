@@ -8,4 +8,3 @@
 - [mermaid](https://github.com/knsv/mermaid)
 - [gruvbox](https://github.com/morhetz/gruvbox)
 - [](https://github.com/)
-- [**_Add your project here (just click on this link!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
