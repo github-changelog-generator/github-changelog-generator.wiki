@@ -1,4 +1,4 @@
-Here is a list of open-source alternative changelog-generation projects.
+Here is a list of open-source alternative changelog-generation projects. And quick review of this abilities:
 
 1. [github-changelog-generator](https://github.com/piwik/github-changelog-generator) - simple list of closed issues
     - [example](https://github.com/piwik/github-changelog-generator/blob/master/screenshot.png)
