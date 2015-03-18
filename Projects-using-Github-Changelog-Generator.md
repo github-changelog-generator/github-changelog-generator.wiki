@@ -7,4 +7,4 @@
 - [clojure-lab](https://github.com/jfacorro/clojure-lab)
 - [mermaid](https://github.com/knsv/mermaid)
 - [gruvbox](https://github.com/morhetz/gruvbox)
-- [_Add your project here!_](https://github.com/)
+- [**_Add your project here!_**](https://github.com/)
