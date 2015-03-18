@@ -33,4 +33,6 @@ Here is a list of open-source alternative changelog-generation projects.
     - no label-filtering, separate lists of different issues.
     - [example](https://github.com/lalitkapoor/github-changes/blob/master/CHANGELOG.md)
 
+2. [ajoslin/conventional-changelog](https://github.com/ajoslin/conventional-changelog)
+
 *If you know other projects - feel free to edit this Wiki page!*
