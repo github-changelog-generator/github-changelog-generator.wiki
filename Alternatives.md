@@ -35,4 +35,11 @@ Here is a list of open-source alternative changelog-generation projects. And qui
 
 2. [ajoslin/conventional-changelog](https://github.com/ajoslin/conventional-changelog)
 
+5. [VCLog](https://rubyworks.github.io/vclog)
+    - customizable via DSL
+    - probably first to support labels, but uses old format `[foo]` (this was before `:foo:` notation became popular).
+    - supports commit prioritization
+    - cross-VCS, works with mercurial too
+    - a bit out of date, but plans to update soon
+
 *If you know other projects - feel free to edit this Wiki page!*
