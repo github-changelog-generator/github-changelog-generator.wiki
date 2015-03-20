@@ -7,5 +7,6 @@
 - [clojure-lab](https://github.com/jfacorro/clojure-lab)
 - [mermaid](https://github.com/knsv/mermaid)
 - [gruvbox](https://github.com/morhetz/gruvbox)
+- [Trillek virtual computer](https://github.com/trillek-team/trillek-vcomputer-module)
 - [](https://github.com/)
 - [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
