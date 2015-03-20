@@ -40,6 +40,7 @@ Here is a list of open-source alternative changelog-generation projects. And qui
     - probably first to support labels, but uses old format `[foo]` (this was before `:foo:` notation became popular).
     - supports commit prioritization
     - cross-VCS, works with mercurial too
+    - can output CHANGELOG or HISTORY style
     - a bit out of date, but plans to update soon
 
 *If you know other projects - feel free to edit this Wiki page!*
