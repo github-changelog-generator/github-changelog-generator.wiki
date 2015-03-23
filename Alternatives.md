@@ -34,13 +34,12 @@ Here is a list of open-source alternative changelog-generation projects. And qui
     - [example](https://github.com/lalitkapoor/github-changes/blob/master/CHANGELOG.md)
 
 2. [ajoslin/conventional-changelog](https://github.com/ajoslin/conventional-changelog)
+    - support ONLY commits with specific format. So, you should use specific commit style at start.
+    - No any integration with GitHub.
+    - [example](https://github.com/ajoslin/conventional-changelog/blob/master/CHANGELOG.md)
 
 5. [VCLog](https://rubyworks.github.io/vclog)
-    - customizable via DSL
-    - probably first to support labels, but uses old format `[foo]` (this was before `:foo:` notation became popular).
-    - supports commit prioritization
-    - cross-VCS, works with mercurial too
-    - can output CHANGELOG or HISTORY style
     - a bit out of date, but plans to update soon
+    - example?
 
 *If you know other projects - feel free to edit this Wiki page!*
