@@ -44,7 +44,9 @@ Here is a list of open-source alternative changelog-generation projects. And qui
 
 6. [ins0/github-changelog-generator](https://github.com/ins0/github-changelog-generator)
     - as author says in readme:
-> inspired by https://github.com/skywinder/github-changelog-generator implemented in PHP.
+
+        > inspired by https://github.com/skywinder/github-changelog-generator implemented in PHP.
+
     - looks very similar, but don't know anything about functionality
     - [example](https://github.com/ins0/github-changelog-generator/blob/master/CHANGELOG.md)
 
