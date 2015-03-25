@@ -50,4 +50,8 @@ Here is a list of open-source alternative changelog-generation projects. And qui
     - looks very similar, but don't know anything about functionality
     - [example](https://github.com/ins0/github-changelog-generator/blob/master/CHANGELOG.md)
 
+7. [rvagg/changelog-maker](https://github.com/rvagg/changelog-maker)
+    - commit-based change log generator
+    - [example](https://github.com/iojs/io.js/blob/v1.x/CHANGELOG.md#commits)
+
 *If you know other projects - feel free to edit this Wiki page!*
