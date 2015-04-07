@@ -10,5 +10,6 @@
 - [Trillek virtual computer](https://github.com/trillek-team/trillek-vcomputer-module)
 - [Jawbone/JBChartView](https://github.com/Jawbone/JBChartView)
 - [FGRibreau/check-build](https://github.com/FGRibreau/check-build)
+- [isair/JSONHelper](https://github.com/isair/JSONHelper)
 - [](https://github.com/)
 - [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
