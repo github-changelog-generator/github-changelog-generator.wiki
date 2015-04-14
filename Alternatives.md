@@ -54,4 +54,8 @@ Here is a list of open-source alternative changelog-generation projects. And qui
     - commit-based change log generator
     - [example](https://github.com/iojs/io.js/blob/v1.x/CHANGELOG.md#commits)
 
+8. [zephiransas/octocam](https://github.com/zephiransas/octocam)
+    - pull request only.
+    - Generate CHANGELOG from range of merge date.
+
 *If you know other projects - feel free to edit this Wiki page!*
