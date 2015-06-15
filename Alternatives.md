@@ -58,4 +58,8 @@ Here is a list of open-source alternative changelog-generation projects. And qui
     - pull request only.
     - Generate CHANGELOG from range of merge date.
 
+9. [thejefe/gplan](https://github.com/TheJefe/gplan)
+    - integrates with or without [Planbox](https://www.planbox.com/)
+    - [example](https://cloud.githubusercontent.com/assets/2390653/7863992/7dd34df2-052d-11e5-80ef-77c2cef5b658.png)
+
 *If you know other projects - feel free to edit this Wiki page!*
