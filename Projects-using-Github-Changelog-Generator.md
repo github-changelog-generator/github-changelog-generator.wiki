@@ -19,5 +19,6 @@
 1. [brigade/overcommit](https://github.com/brigade/overcommit)
 1. [appsquickly/Typhoon](https://github.com/appsquickly/Typhoon)
 1. [Commons-Encryption](https://github.com/TheBlackChamber/commons-encryption)
+1. [Polymer/polymer](https://github.com/Polymer/polymer)
 1. [](https://github.com/)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
