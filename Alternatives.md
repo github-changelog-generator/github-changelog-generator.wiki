@@ -1,4 +1,4 @@
-Here is a list of alternatives (but none satisfied my requirements) with quick review of pros and cons of them.
+### Here is a list of alternatives (but none satisfied my requirements) with quick review of pros and cons of them.
 
 1. [github-changelog-generator](https://github.com/piwik/github-changelog-generator) - simple list of closed issues
     - [example](https://github.com/piwik/github-changelog-generator/blob/master/screenshot.png)
