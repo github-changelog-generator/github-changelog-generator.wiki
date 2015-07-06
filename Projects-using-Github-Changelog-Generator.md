@@ -22,5 +22,6 @@
 1. [Polymer/polymer](https://github.com/Polymer/polymer)
 1. [skywinder/GaugeKit](https://github.com/skywinder/GaugeKit/)
 1. [jamztang/CSStickyHeaderFlowLayout](https://github.com/jamztang/CSStickyHeaderFlowLayout)
+1. [oarrabi/OAStackView](https://github.com/oarrabi/OAStackView)
 1. [](https://github.com/)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
