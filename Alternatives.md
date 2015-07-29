@@ -62,4 +62,9 @@
     - integrates with or without [Planbox](https://www.planbox.com/)
     - [example](https://cloud.githubusercontent.com/assets/2390653/7863992/7dd34df2-052d-11e5-80ef-77c2cef5b658.png)
 
+10. [tf/pr_log](https://github.com/tf/pr_log)
+     - intended for handwritten changelogs
+     - pull requests only
+     - uses GitHub milestones
+
 *If you know other projects - feel free to edit this Wiki page!*
