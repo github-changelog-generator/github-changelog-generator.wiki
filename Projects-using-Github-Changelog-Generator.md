@@ -27,5 +27,6 @@
 1. [szaghi/FoBiS](https://github.com/szaghi/FoBiS)
 1. [szaghi/MaTiSSe](https://github.com/szaghi/MaTiSSe)
 1. [szaghi/BeFoR64](https://github.com/szaghi/BeFoR64)
+1. [citiususc/hipster](https://github.com/citiususc/hipster)
 1. [](https://github.com/)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
