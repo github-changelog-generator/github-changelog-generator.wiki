@@ -29,4 +29,5 @@
 1. [szaghi/BeFoR64](https://github.com/szaghi/BeFoR64)
 1. [citiususc/hipster](https://github.com/citiususc/hipster)
 1. [RappidDev/PhillyBikeShare](https://github.com/RappidDevelopment/PhillyBikeShare-iOS)
+1. [Anvil Connect](https://github.com/anvilresearch/connect)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
