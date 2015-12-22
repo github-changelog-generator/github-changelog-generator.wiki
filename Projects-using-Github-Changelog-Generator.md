@@ -30,5 +30,5 @@
 1. [phrase/phraseapp-in-context-editor-ruby](https://github.com/phrase/phraseapp-in-context-editor-ruby)
 1. [All open-source projects at inaka](http://inaka.github.io)
 1. [Tizonia](https://github.com/tizonia/tizonia-openmax-il)
-1. [](https://github.com/)
+1. [Zengine](https://github.com/zetaops/zengine)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
