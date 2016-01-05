@@ -32,5 +32,6 @@
 1. [Tizonia](https://github.com/tizonia/tizonia-openmax-il)
 1. [Zengine](https://github.com/zetaops/zengine)
 1. [Pyoko](https://github.com/zetaops/pyoko)
+1. [code-cracker/code-cracker](https://github.com/code-cracker/code-cracker)
 1. [](https://github.com/)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
