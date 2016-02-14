@@ -33,10 +33,12 @@
     - no label-filtering, separate lists of different issues.
     - [example](https://github.com/lalitkapoor/github-changes/blob/master/CHANGELOG.md)
 
-2. [ajoslin/conventional-changelog](https://github.com/ajoslin/conventional-changelog)
-    - support ONLY commits with specific format. So, you should use specific commit style at start.
+2. [conventional-changelog](https://github.com/stevemao/conventional-changelog-cli)
     - No any integration with GitHub.
     - [example](https://github.com/ajoslin/conventional-changelog/blob/master/CHANGELOG.md)
+
+3. [conventional-github-releaser](https://github.com/stevemao/conventional-github-releaser)
+
 
 5. [VCLog](https://rubyworks.github.io/vclog)
     - a bit out of date, but plans to update soon
