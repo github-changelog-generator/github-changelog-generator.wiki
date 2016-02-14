@@ -38,7 +38,7 @@
     - [example](https://github.com/ajoslin/conventional-changelog/blob/master/CHANGELOG.md)
 
 3. [conventional-github-releaser](https://github.com/stevemao/conventional-github-releaser)
-
+    - [example](https://github.com/stevemao/conventional-github-releaser/releases)
 
 5. [VCLog](https://rubyworks.github.io/vclog)
     - a bit out of date, but plans to update soon
