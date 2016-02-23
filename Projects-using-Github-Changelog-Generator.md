@@ -35,5 +35,5 @@
 1. [code-cracker/code-cracker](https://github.com/code-cracker/code-cracker)
 1. [opencart/opencart](https://github.com/opencart/opencart)
 1. [rambler-ios/Generamba](https://github.com/rambler-ios/Generamba)
-1. [](https://github.com/)
+1. [Jdroid Framework](https://github.com/maxirosson/jdroid)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
