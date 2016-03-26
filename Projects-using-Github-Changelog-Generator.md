@@ -37,3 +37,4 @@
 1. [rambler-ios/Generamba](https://github.com/rambler-ios/Generamba)
 1. [Jdroid Framework](https://github.com/maxirosson/jdroid)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
+1. [node-irc](https://github.com/martynsmith/node-irc)
