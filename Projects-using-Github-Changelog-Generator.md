@@ -42,4 +42,5 @@
 1. [chullo](https://github.com/Islandora-CLAW/chullo)
 1. [skale-engine](https://github.com/skale-me/skale-engine)
 1. [html-to-react](https://github.com/mikenikles/html-to-react)
+1. [chef](https://github.com/chef/chef)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
