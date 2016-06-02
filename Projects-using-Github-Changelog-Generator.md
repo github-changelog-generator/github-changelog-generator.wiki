@@ -1,5 +1,6 @@
 ###List of GitHub projects:
 
+1. [Panda Linux 64bit](https://github.com/PandaLinux/base-64)
 1. [ActionSheetPicker-3.0](https://github.com/skywinder/ActionSheetPicker-3.0)
 1. [BEMSimpleLineGraph](https://github.com/Boris-Em/BEMSimpleLineGraph)
 1. [seiso](https://github.com/ExpediaDotCom/seiso)
@@ -45,5 +46,4 @@
 1. [chef](https://github.com/chef/chef)
 1. [ohai](https://github.com/chef/ohai)
 1. [friends](https://github.com/JacobEvelyn/friends)
-1. [Panda Linux 64bit](https://github.com/PandaLinux/base-64)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
