@@ -45,4 +45,5 @@
 1. [chef](https://github.com/chef/chef)
 1. [ohai](https://github.com/chef/ohai)
 1. [friends](https://github.com/JacobEvelyn/friends)
+1. [Panda Linux 64bit](https://github.com/PandaLinux/base-64)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
