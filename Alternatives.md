@@ -33,11 +33,10 @@
     - no label-filtering, separate lists of different issues.
     - [example](https://github.com/lalitkapoor/github-changes/blob/master/CHANGELOG.md)
 
-2. [conventional-changelog](https://github.com/stevemao/conventional-changelog-cli)
-    - No any integration with GitHub.
+2. [conventional-changelog](https://github.com/conventional-changelog/conventional-changelog-cli)
     - [example](https://github.com/ajoslin/conventional-changelog/blob/master/CHANGELOG.md)
 
-3. [conventional-github-releaser](https://github.com/stevemao/conventional-github-releaser)
+3. [conventional-github-releaser](https://github.com/conventional-changelog/conventional-github-releaser)
     - [example](https://github.com/stevemao/conventional-github-releaser/releases)
 
 5. [VCLog](https://rubyworks.github.io/vclog)
