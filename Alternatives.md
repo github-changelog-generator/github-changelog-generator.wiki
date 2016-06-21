@@ -68,4 +68,9 @@
      - pull requests only
      - uses GitHub milestones
 
+11. [jasminsehic/pullrequestreleasenotes](https://github.com/jasminsehic/pullrequestreleasenotes)
+     - Generates semantic release notes in markdown from merged commit pull request title and its labels
+     - Supports GitHub, GitLab, TFS, BitBucket
+     - Can optionally publish markdown to Atlassian Confluence and Slack
+
 *If you know other projects - feel free to edit this Wiki page!*
