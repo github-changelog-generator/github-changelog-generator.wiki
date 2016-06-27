@@ -48,4 +48,5 @@
 1. [friends](https://github.com/JacobEvelyn/friends)
 1. [jekyll-development-environment](https://github.com/ferrarimarco/jekyll-development-environment)
 1. [Linguist](https://github.com/github/linguist)
+1. [QtPass](https://github.com/IJhack/QtPass)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
