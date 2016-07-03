@@ -49,4 +49,5 @@
 1. [open-development-environment](https://github.com/ferrarimarco/open-development-environment)
 1. [Linguist](https://github.com/github/linguist)
 1. [QtPass](https://github.com/IJhack/QtPass)
+1. [uTox](https://github.com/GrayHatter/uTox)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
