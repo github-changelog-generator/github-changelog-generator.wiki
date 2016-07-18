@@ -16,6 +16,8 @@ As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* chan
 - **user [USER]**
 
     Username of the owner of target GitHub repo
+    - `github_changelog_generator -u github_username`
+
 - **project [PROJECT]**
 
     Name of project on GitHub
@@ -29,16 +31,20 @@ As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* chan
 
 - **date-format [FORMAT]**
 
-    Date format. Default: **%Y-%m-%d**
+    Date format.
 
-    Date format. Default: **%Y-%m-%d** = (2015-06-11). For example you can use US date format like this:
+    Default: **%Y-%m-%d** = (2015-06-11). 
+
+    For example you can use US date format like this:
     - `github_changelog_generator --date-format "%m/%d/%Y"` It will output (11/06/2015)
 
 - **output [NAME]**
 
-    Output file. Default: **CHANGELOG.md**
+    Output file. 
 
-    Default name is CHANGELOG.md that will placed in current folder. You can specify your name by:
+    Default: **CHANGELOG.md**
+
+    CHANGELOG.md that will placed in current folder. You can specify your name by:
     - `github_changelog_generator --output My_change_log_name.MD`
 
 - **[no-]issues**
@@ -46,93 +52,113 @@ As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* chan
     Include closed issues in changelog.
 
     Default: **true**
+
 - **[no-]issues-wo-labels**
 
     Include closed issues without labels in changelog.
 
     Default: **true**
+
 - **[no-]pr-wo-labels**
 
     Include pull requests without labels in changelog. 
 
     Default: **true**
+
 - **[no-]pull-requests**
 
     Include pull-requests in changelog.
 
     Default: **true**
+
 - **[no-]filter-by-milestone**
 
     Use milestone to detect when issue was resolved.
 
     Default: **true**
+
 - **[no-]author**
 
     Add author of pull-request in the end. 
 
     Default: **true**
+
 - **unreleased-only**
 
     Generate log from unreleased closed issues only.
+
 - **[no-]unreleased**
 
     Add to log unreleased closed issues. 
 
     Default: **true**
+
 - **unreleased-label [label]**
 
     Add to log unreleased closed issues.
 
     Default: **true**
+
 - **[no-]compare-link**
 
     Include compare link (Full Changelog) between older version and newer version.
 
     Default: **true**
+
 - **include-labels**
 
     x,y,z      Only issues with the specified labels will be included in the changelog.
 
     Default: **'bug,enhancement'**
+
 - **exclude-labels**
 
     x,y,z      Issues with the specified labels will be always excluded from changelog.
 
     Default: **'duplicate,question,invalid,wontfix'**
+
 - **bug-labels**
 
     x,y,z      Issues with the specified labels will be always added to "Fixed bugs" section.
 
     Default: **'bug,Bug'**
+
 - **enhancement-labels**
 
     x,y,z      Issues with the specified labels will be always added to "Implemented enhancements" section.
 
     Default: **'enhancement,Enhancement'**
+
 - **between-tags**
 
     x,y,z      Change log will be filled only between specified tags
+
 - **exclude-tags**
 
     x,y,z      Change log will be exclude specified tags
+
 - **max-issues [NUMBER]**
 
     Max number of issues to fetch from GitHub.
 
     Default: **unlimited**
+
 - **github-site [URL]**
 
     The Enterprise Github site on which your project is hosted.
     - `github_changelog_generator --github-site http(s)://[hostname]`
+
 - **github-api [URL]**
 
     The enterprise endpoint to use for your Github API.
     - `github_changelog_generator --github-api http(s)://[hostname]/api/v3`
+
 - **simple-list**
 
     Create simple list from issues and pull requests. 
 
     Default: **false**
+
 - **future-release [RELEASE-VERSION]**
 
     Put the unreleased changes in the specified release number.
@@ -144,9 +170,11 @@ As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* chan
     Run verbosely.
 
     Default: **true**
+
 - **version**
 
     Print version number
+
 - **help**
 
     Displays Help
