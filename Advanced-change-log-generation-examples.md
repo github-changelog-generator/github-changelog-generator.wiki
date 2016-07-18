@@ -101,9 +101,11 @@ As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* chan
 - **github-site [URL]**          
 
     The Enterprise Github site on which your project is hosted.
+    - `github_changelog_generator --github-site http(s)://[hostname]`
 - **github-api [URL]**           
 
     The enterprise endpoint to use for your Github API.
+    - `github_changelog_generator --github-api http(s)://[hostname]/api/v3`
 - **simple-list**                
 
     Create simple list from issues and pull requests. Default is false.
