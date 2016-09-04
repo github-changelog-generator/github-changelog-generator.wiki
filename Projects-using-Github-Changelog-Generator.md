@@ -51,4 +51,5 @@
 1. [QtPass](https://github.com/IJhack/QtPass)
 1. [uTox](https://github.com/GrayHatter/uTox)
 1. [Transfer.sh](https://github.com/kartikarora/Transfer.sh)
+1. [OSMBC](https://github.com/TheFive/osmbc)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
