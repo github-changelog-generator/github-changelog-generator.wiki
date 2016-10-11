@@ -54,4 +54,5 @@
 1. [OSMBC](https://github.com/TheFive/osmbc)
 1. [Bromine](https://github.com/Thibstars/Bromine)
 1. [Quke](https://github.com/EnvironmentAgency/quke)
+1. [Foulkon](https://github.com/Tecsisa/foulkon)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
