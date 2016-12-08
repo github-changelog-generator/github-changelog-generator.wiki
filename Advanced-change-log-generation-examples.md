@@ -128,6 +128,11 @@ As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* chan
     x,y,z      Issues with the specified labels will be always added to "Implemented enhancements" section.
 
     Default: **'enhancement,Enhancement'**
+- **issue-line-labels**
+
+    Adds a list of labels in brackets, following the issue title. E.g. `Update README.md to include new stuff #213 [Documentation][Enhancement]`
+
+    Default: **false**
 
 - **between-tags**
 
