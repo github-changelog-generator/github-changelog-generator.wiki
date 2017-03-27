@@ -58,4 +58,5 @@
 1. [UFGQ](https://github.com/CollectiveIndustries/UFGQ)
 1. [generator-weppy-mvc](https://github.com/mijdavis2/generator-weppy-mvc)
 1. [Vox Pupuli](https://github.com/voxpupuli)
+1. [Muon](https://github.com/muoncore)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
