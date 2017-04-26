@@ -60,4 +60,5 @@
 1. [Vox Pupuli](https://github.com/voxpupuli)
 1. [Muon](https://github.com/muoncore)
 1. [devopsdays-theme](https://github.com/devopsdays/devopsdays-theme)
+1. [UserLine](https://github.com/THIBER-ORG/userline)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
