@@ -1,5 +1,6 @@
 ### List of GitHub projects:
 
+1. [NecroBot](https://github.com/Necrobot-Private/NecroBot)
 1. [Panda Linux 64bit](https://github.com/PandaLinux/base-64)
 1. [ActionSheetPicker-3.0](https://github.com/skywinder/ActionSheetPicker-3.0)
 1. [BEMSimpleLineGraph](https://github.com/Boris-Em/BEMSimpleLineGraph)
