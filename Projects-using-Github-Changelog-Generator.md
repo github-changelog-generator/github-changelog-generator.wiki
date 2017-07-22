@@ -65,4 +65,5 @@
 1. [castanet](https://github.com/mattstratton/castanet)
 1. [maven-cache-resource](https://github.com/olhtbr/maven-cache-resource)
 1. [depy](https://github.com/depy-io/depy)
+1. [go-swagger](https://github.com/go-swagger/go-swagger)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
