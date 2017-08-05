@@ -1,101 +1,97 @@
 ## Basic Usage
-**It's really simple**:
 
-- If your **git remote**
+It's really simple!
 
-    `origin` refers to your GitHub repo, then just go to your project folder and run:
-    - `github_changelog_generator`
+If your `git remote origin` refers to your GitHub repo, then either…
+    - run `github_changelog_generator` in your project folder; OR
+    - run `github_changelog_generator  github_username/github_project` from anywhere
 
--  or from anywhere:
-    - `github_changelog_generator  github_username/github_project`
-
-As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* changelog.
+You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
 
 ## Additional options:
+
 - **user [USER]**
 
-    Username of the owner of target GitHub repo
+    Username of the GitHub repo's owner
     - `github_changelog_generator -u github_username`
 
 - **project [PROJECT]**
 
-    Name of project on GitHub
-    Just convenience options to specify user/project:
+    Repo name on GitHub
     - `github_changelog_generator -u github_username -p github_project`
 
 - **token [TOKEN]**
 
-    To make more than 50 requests per hour your GitHub token is required.
+    To make more than 50 requests per hour, your GitHub token is required.
     - `github_changelog_generator --token 1234567890abcdef`
 
 - **date-format [FORMAT]**
 
     Date format.
 
-    Default: **%Y-%m-%d** = (2015-06-11). 
+    Default: `**%Y-%m-%d** = (2015-06-11)` 
 
-    For example you can use US date format like this:
+    For example, you can use US date format like this:
     - `github_changelog_generator --date-format "%m/%d/%Y"` It will output (11/06/2015)
 
 - **output [NAME]**
 
-    Output file. 
+    Output filename. 
 
-    Default: **CHANGELOG.md**
+    Default: **`CHANGELOG.md`**
 
-    CHANGELOG.md that will placed in current folder. You can specify your name by:
     - `github_changelog_generator --output My_change_log_name.MD`
 
 - **[no-]issues**
 
-    Include closed issues in changelog.
+    Include closed Issues in changelog.
 
     Default: **true**
 
 - **[no-]issues-wo-labels**
 
-    Include closed issues without labels in changelog.
+    Include closed Issues without labels in changelog.
 
     Default: **true**
 
 - **[no-]pr-wo-labels**
 
-    Include pull requests without labels in changelog. 
+    Include Pull Requests without labels. 
 
     Default: **true**
 
 - **[no-]pull-requests**
 
-    Include pull-requests in changelog.
+    Include Pull Requests.
 
     Default: **true**
 
 - **[no-]filter-by-milestone**
 
-    Use milestone to detect when issue was resolved.
+    Use Milestones to detect when an Issue was resolved.
 
     Default: **true**
 
 - **[no-]author**
 
-    Add author of pull-request in the end. 
+    Add author of Pull Request in the end. 
 
     Default: **true**
 
 - **unreleased-only**
 
-    Generate log from unreleased closed issues only.
+    ONLY include unreleased, closed Issues.
 
 - **[no-]unreleased**
 
-    Add to log unreleased closed issues. 
+    Include unreleased, closed Issues. 
 
     Default: **true**
 
 - **unreleased-label [label]**
 
-    Add to log unreleased closed issues.
+    Include unreleased, closed Issues with `[label]`.
 
     Default: **true**
 
@@ -107,30 +103,31 @@ As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* chan
 
 - **include-labels**
 
-    x,y,z      Only issues with the specified labels will be included in the changelog.
+    x,y,z      Only include Issues with the specified labels.
 
     Default: **'bug,enhancement'**
 
 - **exclude-labels**
 
-    x,y,z      Issues with the specified labels will be always excluded from changelog.
+    x,y,z      Exclude Issues with the specified labels.
 
     Default: **'duplicate,question,invalid,wontfix'**
 
 - **bug-labels**
 
-    x,y,z      Issues with the specified labels will be always added to "Fixed bugs" section.
+    x,y,z      Always include Issues with the specified labels in "Fixed bugs".
 
     Default: **'bug,Bug'**
 
 - **enhancement-labels**
 
-    x,y,z      Issues with the specified labels will be always added to "Implemented enhancements" section.
+    x,y,z      Always include Issues with the specified labels in "Implemented enhancements".
 
     Default: **'enhancement,Enhancement'**
+
 - **issue-line-labels**
 
-    Adds a list of labels in brackets, following the issue title. E.g.
+    Add a list of bracket-enclosed labels after the Issue. E.g.
  
    `Update README.md to include new stuff #213 [Documentation][Enhancement]`
 
@@ -138,11 +135,11 @@ As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* chan
 
 - **between-tags**
 
-    x,y,z      Change log will be filled only between specified tags
+    x,y,z      Only generate items between specified tags.
 
 - **exclude-tags**
 
-    x,y,z      Change log will be exclude specified tags
+    x,y,z      Exclude specified tags.
 
 - **max-issues [NUMBER]**
 
@@ -162,15 +159,16 @@ As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* chan
 
 - **simple-list**
 
-    Create simple list from issues and pull requests. 
+    Create simple list from Issues and Pull Requests. 
 
     Default: **false**
 
 - **future-release [RELEASE-VERSION]**
 
-    Put the unreleased changes in the specified release number.
+    Put unreleased changes in the specified release number.
 
-    This will replace `Unreleased` section to specified  tag. Useful, when you want to generate change log **before** tagging.
+    This will replace `Unreleased` section with the specified tag. 
+    Handy for generating change logs **before** tagging.
 
 - **[no-]verbose**
 
@@ -180,8 +178,8 @@ As output you will get `CHANGELOG.md` file with pretty *Markdown-formatted* chan
 
 - **version**
 
-    Print version number
+    Print version number.
 
 - **help**
 
-    Displays Help
+    Displays help.
