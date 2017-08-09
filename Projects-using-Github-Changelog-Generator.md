@@ -68,4 +68,5 @@
 1. [go-swagger](https://github.com/go-swagger/go-swagger)
 1. [qchas](https://github.com/ardeleanasm/qchas)
 1. [JALA](https://github.com/Dynamic-Gravity/JALA)
+1. [fog-aws](https://github.com/fog/fog-aws)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
