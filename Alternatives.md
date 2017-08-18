@@ -72,5 +72,13 @@
      - Generates semantic release notes in markdown from merged commit pull request title and its labels
      - Supports GitHub, GitLab, TFS, BitBucket
      - Can optionally publish markdown to Atlassian Confluence and Slack
+  
+12. [duraki/devist](https://github.com/duraki/devist)
+     - specifically crafted (raw) readable format 
+     - markdown supported, offer export to html
+     - sort / releases / etc.
+     - out-of-the-box git & deployment integration
+     - ruby gem/cli
+     - [example](http://devist.io/img/convert.png)
 
 *If you know other projects - feel free to edit this Wiki page!*
