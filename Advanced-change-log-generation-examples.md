@@ -3,8 +3,9 @@
 It's really simple!
 
 If your `git remote origin` refers to your GitHub repo, then either…
-    - run `github_changelog_generator` in your project folder; OR
-    - run `github_changelog_generator  github_username/github_project` from anywhere
+
+- run `github_changelog_generator` in your project folder; OR
+- run `github_changelog_generator  github_username/github_project` from anywhere
 
 You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
