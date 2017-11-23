@@ -80,5 +80,7 @@
      - out-of-the-box git & deployment integration
      - ruby gem/cli
      - [example](http://devist.io/img/convert.png)
+13. [fossamagna/github-changelog-generator](https://github.com/fossamagna/github-changelog-generator)
+     - No examples provided
 
 *If you know other projects - feel free to edit this Wiki page!*
