@@ -70,4 +70,5 @@
 1. [JALA](https://github.com/Dynamic-Gravity/JALA)
 1. [fog-aws](https://github.com/fog/fog-aws)
 1. [moodle_mod-groupformation](https://github.com/moodlepeers/moodle-mod_groupformation/)
+1. [PX4 Pro Autopilot](http://px4.io/)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
