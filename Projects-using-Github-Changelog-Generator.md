@@ -72,4 +72,5 @@
 1. [moodle_mod-groupformation](https://github.com/moodlepeers/moodle-mod_groupformation/)
 1. [PX4 Pro Autopilot](http://px4.io/)
 1. [shelljs](https://github.com/shelljs/shelljs)
+1. [JYugiohDb](https://github.com/BoGnY/JYugiohDb)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
