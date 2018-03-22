@@ -74,4 +74,5 @@
 1. [shelljs](https://github.com/shelljs/shelljs)
 1. [JYugiohDb](https://github.com/BoGnY/JYugiohDb)
 1. [bulma-extensions](https://github.com/Wikiki/bulma-extensions)
+1. [refinery-platform](https://github.com/refinery-platform/refinery-platform)
 1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
