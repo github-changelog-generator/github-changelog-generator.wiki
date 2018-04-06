@@ -238,7 +238,7 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
 - **exclude-tags-regex [REGEX]**
 
-  Apply a regular expression on tag names so that they can be excluded, for example: --exclude-tags-regex ".*\+\d{1,}".
+  Apply a regular expression on tag names so that they can be excluded, for example: `--exclude-tags-regex ".*\+\d{1,}"`.
 
 - **since-tag x**
 
