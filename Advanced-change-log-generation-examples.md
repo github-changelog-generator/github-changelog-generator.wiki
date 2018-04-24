@@ -51,54 +51,6 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
   Optional base file to append generated changes to.
 
-- **breaking-label [LABEL]**
-
-  Set up custom label for breaking changes section.
-
-  Default: **"Breaking changes:"**
-
-- **enhancement-label [LABEL]**
-
-  Set up custom label for enhancements section.
-
-  Default: **"Implemented enhancements:"**
-
-- **bugs-label [LABEL]**
-
-  Set up custom label for bug-fixes section.
-
-  Default: **"Fixed bugs:"**
-
-- **deprecated-label [LABEL]**
-
-  Set up custom label for deprecated section.
-
-  Default: **"Deprecated:"**
-
-- **removed-label [LABEL]**
-
-  Set up custom label for removed section.
-
-  Default: **"Removed:"**
-
-- **security-label [LABEL]**
-
-  Set up custom label for security section.
-
-  Default: **"Security:"**
-
-- **issues-label [LABEL]**
-
-  Set up custom label for closed-issues section.
-
-  Default: **"Closed issues:"**
-
-- **pr-label [LABEL]**
-
-  Set up custom label for pull requests section.
-
-  Default: **"**Merged pull requests:**"**
-
 - **header-label [LABEL]**
 
   Set up custom header label.
@@ -189,41 +141,7 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
   Default: **'duplicate,question,invalid,wontfix'**
 
-- **breaking-labels x,y,z**
 
-  Issues with these labels will be added to a new section, called "Breaking changes".
-
-  Default: **'backwards-incompatible,breaking'**
-
-- **enhancement-labels x,y,z**
-
-  Issues with the specified labels will be added to "Implemented enhancements" section.
-
-  Default: **'enhancement,Enhancement'**
-
-- **bug-labels x,y,z**
-
-  Issues with the specified labels will be added to "Fixed bugs" section.
-
-  Default: **'bug,Bug'**
-
-- **deprecated-labels x,y,z**
-
-  Issues with the specified labels will be added to a section called "Deprecated".
-
-  Default: **'deprecated,Deprecated'**
-
-- **removed-labels x,y,z**
-
-  Issues with the specified labels will be added to a section called "Removed".
-
-  Default: **'removed,Removed'**
-
-- **security-labels x,y,z**
-
-  Issues with the specified labels will be added to a section called "Security fixes".
-
-  Default: **'security,Security'**
 
 - **issue-line-labels x,y,z**
 
@@ -327,3 +245,92 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 - **help**
 
   Displays Help.
+
+
+### Section Options
+
+- **breaking-label [LABEL]**
+
+  Set up custom label for breaking changes section.
+
+  Default: **"Breaking changes:"**
+
+- **breaking-labels x,y,z**
+
+  Issues with these labels will be added to a new section, called "Breaking changes".
+
+  Default: **'backwards-incompatible,breaking'**
+
+- **enhancement-label [LABEL]**
+
+  Set up custom label for enhancements section.
+
+  Default: **"Implemented enhancements:"**
+
+- **enhancement-labels x,y,z**
+
+  Issues with the specified labels will be added to "Implemented enhancements" section.
+
+  Default: **'enhancement,Enhancement'**
+
+- **bugs-label [LABEL]**
+
+  Set up custom label for bug-fixes section.
+
+  Default: **"Fixed bugs:"**
+
+- **bug-labels x,y,z**
+
+  Issues with the specified labels will be added to "Fixed bugs" section.
+
+  Default: **'bug,Bug'**
+
+- **deprecated-label [LABEL]**
+
+  Set up custom label for deprecated section.
+
+  Default: **"Deprecated:"**
+
+- **deprecated-labels x,y,z**
+
+  Issues with the specified labels will be added to a section called "Deprecated".
+
+  Default: **'deprecated,Deprecated'**
+
+- **removed-label [LABEL]**
+
+  Set up custom label for removed section.
+
+  Default: **"Removed:"**
+
+- **removed-labels x,y,z**
+
+  Issues with the specified labels will be added to a section called "Removed".
+
+  Default: **'removed,Removed'**
+
+- **security-label [LABEL]**
+
+  Set up custom label for security section.
+
+  Default: **"Security:"**
+
+- **security-labels x,y,z**
+
+  Issues with the specified labels will be added to a section called "Security fixes".
+
+  Default: **'security,Security'**
+
+- **issues-label [LABEL]**
+
+  Set up custom label for closed-issues section.
+
+  Default: **"Closed issues:"**
+
+- **pr-label [LABEL]**
+
+  Set up custom label for pull requests section.
+
+  Default: **"**Merged pull requests:**"**
+
+
