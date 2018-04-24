@@ -93,6 +93,12 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
   Default: **"Closed issues:"**
 
+- **pr-label [LABEL]**
+
+  Set up custom label for pull requests section.
+
+  Default: **"**Merged pull requests:**"**
+
 - **header-label [LABEL]**
 
   Set up custom header label.
@@ -111,12 +117,6 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
   Add YAML front matter. Formatted as JSON because it's easier to add on the command line.
 
-- **pr-label [LABEL]**
-
-  Set up custom label for pull requests section.
-
-  Default: **"**Merged pull requests:**"**
-
 - **[no-]issues**
 
   Include closed issues in changelog.
@@ -129,15 +129,15 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
   Default: **true**
 
-- **[no-]pr-wo-labels**
-
-  Include pull requests without labels in changelog.
-
-  Default: **true**
-
 - **[no-]pull-requests**
 
   Include pull-requests in changelog.
+
+  Default: **true**
+
+- **[no-]pr-wo-labels**
+
+  Include pull requests without labels in changelog.
 
   Default: **true**
 
@@ -157,7 +157,7 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
   Use GitHub tags instead of Markdown links for the author of an issue or pull-request.
 
-- **unreleased-only
+- **unreleased-only**
 
   Generate log from unreleased closed issues only.
 
