@@ -77,3 +77,4 @@
 1. [refinery-platform](https://github.com/refinery-platform/refinery-platform)
 1. [moviepy](https://github.com/zulko/moviepy)
 1. [dovecot-ceph-plugin](https://github.com/ceph-dovecot/dovecot-ceph-plugin/)
+1. [Kimai 2 - Time-Tracking](https://github.com/kevinpapst/kimai2)
