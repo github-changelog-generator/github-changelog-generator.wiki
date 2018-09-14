@@ -54,7 +54,7 @@
 1. [Transfer.sh](https://github.com/kartikarora/Transfer.sh)
 1. [OSMBC](https://github.com/TheFive/osmbc)
 1. [Bromine](https://github.com/Thibstars/Bromine)
-1. [Quke](https://github.com/EnvironmentAgency/quke)
+1. [Quke](https://github.com/DEFRA/quke)
 1. [Foulkon](https://github.com/Tecsisa/foulkon)
 1. [UFGQ](https://github.com/CollectiveIndustries/UFGQ)
 1. [generator-weppy-mvc](https://github.com/mijdavis2/generator-weppy-mvc)
