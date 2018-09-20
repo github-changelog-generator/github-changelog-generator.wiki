@@ -78,3 +78,5 @@
 1. [moviepy](https://github.com/zulko/moviepy)
 1. [dovecot-ceph-plugin](https://github.com/ceph-dovecot/dovecot-ceph-plugin/)
 1. [Kimai 2 - Time-Tracking](https://github.com/kevinpapst/kimai2)
+<!--- For the convenience of future contributors, Please, do not remove the last line from the wiki! -->
+1. [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
