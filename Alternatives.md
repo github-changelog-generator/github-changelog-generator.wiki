@@ -80,9 +80,14 @@
      - out-of-the-box git & deployment integration
      - ruby gem/cli
      - [example](http://devist.io/img/convert.png)
+
 13. [fossamagna/github-changelog-generator](https://github.com/fossamagna/github-changelog-generator)
      - Written in Javascript
      - Can be used with `.ejs` templates
      - No examples provided
+
+14. [dvmonroe/release-notes](https://github.com/dvmonroe/release-notes)
+     - Written in ruby
+     - Similar, but based on your git log/commit subject lines rather than GH api
 
 *If you know other projects - feel free to edit this Wiki page!*
