@@ -1,1 +1,0 @@
-[Larry Strickland](larrystrickland.ws1@gmail.com)
