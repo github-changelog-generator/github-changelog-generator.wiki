@@ -90,4 +90,9 @@
      - Written in ruby
      - Similar, but based on your git log/commit subject lines rather than GH api
 
+15. [git-chglog/git-chglog](https://github.com/git-chglog/git-chglog)
+     - Written in Golang
+     - Commit message and format
+     - Changelog templates
+
 *If you know other projects - feel free to edit this Wiki page!*
