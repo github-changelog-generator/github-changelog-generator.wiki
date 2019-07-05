@@ -81,7 +81,7 @@
 1. [abntex/limarka](https://github.com/abntex/limarka)
 1. [RAMSTK](https://github.com/ReliaQualAssociates/ramstk)
 <!--- Here is your template below ⬇️j Enjoy! :) -> 
-1. []() 
+1. [just-handlebars-helpers](https://github.com/leapfrogtechnology/just-handlebars-helpers) 
 -->
 <!--- For the convenience of future contributors, Please, do not remove the last line from the wiki! -->
 [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
