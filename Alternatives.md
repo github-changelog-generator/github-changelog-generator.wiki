@@ -95,4 +95,15 @@
      - Commit message and format
      - Changelog templates
 
+16. [cswebworks/CS.Changelog](https://github.com/cswebworks/CS.Changelog)
+     - Written in C#/.Net standard/Core making it available on Windows, Unix and Mac
+     - Gitflow-conventions based, independent of GH API (or any server)
+     - Output to Json, Xml, Markdown and Html
+     - Supports append, changes to modified change log are persisted
+     - Supports human friendly release names, configurable change categories.
+     - Configurable commit details linking
+     - Configurable issue tracker linking
+     - Quite alpha
+     - [example](https://github.com/cswebworks/CS.Changelog/raw/develop/Changelog_Example.png)
+
 *If you know other projects - feel free to edit this Wiki page!*
