@@ -106,4 +106,13 @@
      - Quite alpha
      - [example](https://github.com/cswebworks/CS.Changelog/raw/develop/Changelog_Example.png)
 
+17. [nextreleaseio/next-release](https://github.com/nextreleaseio/next-release)
+     - GitHub App based integration
+     - Support for both issues & pull requests
+     - Generates semantic release notes in markdown based on merged pull request / issue titles and their labels
+     - Slack notification support
+     - Optional export to MS Word
+     - Past Release Note filtering & searching
+     - [example](https://github.com/nextreleaseio/example-branch-per-environment/pull/5)
+
 *If you know other projects - feel free to edit this Wiki page!*
