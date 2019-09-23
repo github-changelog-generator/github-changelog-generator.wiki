@@ -83,6 +83,7 @@
 1. [just-handlebars-helpers](https://github.com/leapfrogtechnology/just-handlebars-helpers) 
 1. [boss](https://github.com/kabirbaidhya/boss) 
 1. [async-store](https://github.com/leapfrogtechnology/async-store) 
+1. [Manuskript](https://github.com/olivierkes/manuskript)
 <!--- Here is your template below ⬇️j Enjoy! :) -> 
 
 -->
