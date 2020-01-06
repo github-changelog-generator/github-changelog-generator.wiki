@@ -84,8 +84,6 @@
 1. [boss](https://github.com/kabirbaidhya/boss) 
 1. [async-store](https://github.com/leapfrogtechnology/async-store) 
 1. [Manuskript](https://github.com/olivierkes/manuskript)
-<!--- Here is your template below ⬇️j Enjoy! :) -> 
-
--->
+1. [changelogsfromtags](https://pypi.org/project/changelogfromtags/)
 <!--- For the convenience of future contributors, Please, do not remove the last line from the wiki! -->
 [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
