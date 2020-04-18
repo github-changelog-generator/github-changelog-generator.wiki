@@ -63,7 +63,8 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
 - **add-sections [HASH, STRING]**
 
-  Add new sections but keep the default sections.
+  Add new sections but keep the default sections. For example:
+  `github_changelog_generator --add-sections '{"documentation":{"prefix":"**Documentation updates:**","labels":["documentation"]}}'`
 
 - **front-matter [JSON]**
 
