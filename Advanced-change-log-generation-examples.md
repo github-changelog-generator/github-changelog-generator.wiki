@@ -65,7 +65,7 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
   Add new sections but keep the default sections. 
 
-  For example, you can add a "Documentation uodates" section for things labelled `documentation`:
+  For example, you can add a "Documentation updates" section for things labelled `documentation`:
   - `github_changelog_generator --add-sections '{"documentation":{"prefix":"**Documentation updates:**","labels":["documentation"]}}'`
 
 - **front-matter [JSON]**
