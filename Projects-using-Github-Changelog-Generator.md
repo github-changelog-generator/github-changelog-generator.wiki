@@ -87,5 +87,7 @@
 1. [changelogsfromtags](https://pypi.org/project/changelogfromtags/)
 1. [W3C ReSpec](https://github.com/w3c/respec)
 1. [Circleci Github Changelog Generator](https://github.com/onimur/circleci-github-changelog-generator)
+1. [OSMBC](https://github.com/TheFive/osmbc) Multi Language CMS for [weeklyOSM](http://weeklyosm.eu/de/)
+
 <!--- For the convenience of future contributors, Please, do not remove the last line from the wiki! -->
 [**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
