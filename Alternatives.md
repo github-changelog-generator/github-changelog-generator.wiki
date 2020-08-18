@@ -3,9 +3,9 @@
 1. [**github-changelog-generator (this repo)**](https://github.com/piwik/github-changelog-generator) - simple list of closed issues
     - ✅ cross-platform (Windows, OSX, Linux)
     - ✅ Support for both issues & pull requests
-    - ✅ Docker supprt
-    - ✅ Oath token support
-    - ✅ Customizable (flexible filetrs and settings)
+    - ✅ Docker support
+    - ✅ Oauth token support
+    - ✅ Customizable (flexible filters and settings)
     - ✅ Supports GitHub / GitLab, TFS, BitBucket
     - Written in ruby
     - [example](https://github.com/piwik/github-changelog-generator/blob/master/screenshot.png)
