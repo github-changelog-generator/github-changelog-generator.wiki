@@ -91,4 +91,4 @@
 1. [Terrascan](https://github.com/accurics/terrascan)
 
 <!--- For the convenience of future contributors, Please, do not remove the last line from the wiki! -->
-[**_Add your project here (click me!)_**](https://github.com/skywinder/Github-Changelog-Generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
+[**_Add your project here (click me!)_**](https://github.com/github-changelog-generator/github-changelog-generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
