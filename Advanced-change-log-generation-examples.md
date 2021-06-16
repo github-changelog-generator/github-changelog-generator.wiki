@@ -235,6 +235,10 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
   Paths to Ruby file(s) to require before generating changelog.
 
+- **config-file .my_custom_special_config**
+
+  Path to configuration file, which otherwise defaults to ".github_changelog_generator".
+
 - **[no-]verbose**
 
   Run verbosely.
