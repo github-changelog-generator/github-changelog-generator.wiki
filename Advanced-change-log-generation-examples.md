@@ -225,6 +225,10 @@ You’ll get a pretty, markdown-formatted `CHANGELOG.md` file.
 
   Default: **github-changelog-logger.log in a temporary directory**
 
+- **config_file** [CONFIG_FILE]
+ 
+  Path to a configuration file. Defaults to `.github_changelog_generator`.
+
 - **ssl-ca-file [PATH]**
 
   Path to cacert.pem file.
