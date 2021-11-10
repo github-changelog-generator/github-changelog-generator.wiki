@@ -90,6 +90,7 @@
 1. [OSMBC](https://github.com/TheFive/osmbc): Multi Language CMS for [weeklyOSM](http://weeklyosm.eu/de/)
 1. [Terrascan](https://github.com/accurics/terrascan)
 1. [inSPy-Logger](https://github.com/Inspyre-Softworks/inSPy-Logger) - In alpha, ask me for help if needed. Contributors/Ideas/Suggestions/Bug Reports welcome!
+1. [Popular posts](https://github.com/lordealeister/popular-posts): Enable view count on WordPress posts
 
 <!--- For the convenience of future contributors, Please, do not remove the last line from the wiki! -->
 [**_Add your project here (click me!)_**](https://github.com/github-changelog-generator/github-changelog-generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
