@@ -92,6 +92,8 @@
 1. [inSPy-Logger](https://github.com/Inspyre-Softworks/inSPy-Logger) - In alpha, ask me for help if needed. Contributors/Ideas/Suggestions/Bug Reports welcome!
 1. [Popular posts](https://github.com/lordealeister/popular-posts): Enable view count on WordPress posts
 1. [k0kubun/pp](https://github.com/k0kubun/pp): Colored pretty printer for Go language
+1. [DfE-Digital/dfe-analytics](https://github.com/DFE-Digital/dfe-analytics): Emit standard analytics events from your Rails application
+1. [DfE-Digital/dfe-reference-data](https://github.com/DFE-Digital/dfe-reference-data): Uniform interface to high-quality reference data lists
 
 <!--- For the convenience of future contributors, Please, do not remove the last line from the wiki! -->
 [**_Add your project here (click me!)_**](https://github.com/github-changelog-generator/github-changelog-generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
