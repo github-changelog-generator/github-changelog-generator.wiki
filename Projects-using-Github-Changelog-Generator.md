@@ -52,7 +52,6 @@
 1. [QtPass](https://github.com/IJhack/QtPass)
 1. [uTox](https://github.com/GrayHatter/uTox)
 1. [Transfer.sh](https://github.com/kartikarora/Transfer.sh)
-1. [OSMBC](https://github.com/TheFive/osmbc)
 1. [Bromine](https://github.com/Thibstars/Bromine)
 1. [Quke](https://github.com/DEFRA/quke)
 1. [Foulkon](https://github.com/Tecsisa/foulkon)
