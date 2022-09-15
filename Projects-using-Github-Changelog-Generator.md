@@ -88,7 +88,10 @@
 1. [Circleci Github Changelog Generator](https://github.com/onimur/circleci-github-changelog-generator)
 1. [OSMBC](https://github.com/TheFive/osmbc): Multi Language CMS for [weeklyOSM](http://weeklyosm.eu/de/)
 1. [Terrascan](https://github.com/accurics/terrascan)
-1. [inSPy-Logger](https://github.com/Inspyre-Softworks/inSPy-Logger) - In alpha, ask me for help if needed. Contributors/Ideas/Suggestions/Bug Reports welcome!
+1. [inSPy-Logger](https://github.com/Inspyre-Softworks/inSPy-Logger) - In alpha, ask me for help if needed. 
+1. [Arrow-rs]
+(https://github.com/apache/arrow-rs)
+Contributors/Ideas/Suggestions/Bug Reports welcome!
 1. [Popular posts](https://github.com/lordealeister/popular-posts): Enable view count on WordPress posts
 1. [k0kubun/pp](https://github.com/k0kubun/pp): Colored pretty printer for Go language
 1. [DfE-Digital/dfe-analytics](https://github.com/DFE-Digital/dfe-analytics): Emit standard analytics events from your Rails application
