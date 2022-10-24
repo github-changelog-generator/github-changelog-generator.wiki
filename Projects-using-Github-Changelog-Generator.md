@@ -8,7 +8,9 @@
 1. [Parsimmon](https://github.com/ayanonagon/Parsimmon)
 1. [clojure-lab](https://github.com/jfacorro/clojure-lab)
 1. [mermaid](https://github.com/knsv/mermaid)
-1. [gruvbox](https://github.com/morhetz/gruvbox)
+1. [gruvbox](https://github.com/morhetz/gruvbox)```* 
+***
+```
 1. [Trillek virtual computer](https://github.com/trillek-team/trillek-vcomputer-module)
 1. [Jawbone/JBChartView](https://github.com/Jawbone/JBChartView)
 1. [FGRibreau/check-build](https://github.com/FGRibreau/check-build)
