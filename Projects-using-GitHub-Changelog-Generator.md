@@ -8,9 +8,7 @@
 1. [Parsimmon](https://github.com/ayanonagon/Parsimmon)
 1. [clojure-lab](https://github.com/jfacorro/clojure-lab)
 1. [mermaid](https://github.com/knsv/mermaid)
-1. [gruvbox](https://github.com/morhetz/gruvbox)```* 
-***
-```
+1. [gruvbox](https://github.com/morhetz/gruvbox)
 1. [Trillek virtual computer](https://github.com/trillek-team/trillek-vcomputer-module)
 1. [Jawbone/JBChartView](https://github.com/Jawbone/JBChartView)
 1. [FGRibreau/check-build](https://github.com/FGRibreau/check-build)
@@ -92,7 +90,6 @@
 1. [Terrascan](https://github.com/accurics/terrascan)
 1. [inSPy-Logger](https://github.com/Inspyre-Softworks/inSPy-Logger) - In alpha, ask me for help if needed. 
 1. [Arrow-rs](https://github.com/apache/arrow-rs)
-Contributors/Ideas/Suggestions/Bug Reports welcome!
 1. [Popular posts](https://github.com/lordealeister/popular-posts): Enable view count on WordPress posts
 1. [k0kubun/pp](https://github.com/k0kubun/pp): Colored pretty printer for Go language
 1. [DfE-Digital/dfe-analytics](https://github.com/DFE-Digital/dfe-analytics): Emit standard analytics events from your Rails application
