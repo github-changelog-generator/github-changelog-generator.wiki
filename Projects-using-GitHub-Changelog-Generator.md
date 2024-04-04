@@ -96,6 +96,7 @@
 1. [DfE-Digital/dfe-reference-data](https://github.com/DFE-Digital/dfe-reference-data): Uniform interface to high-quality reference data lists
 1. [aklivity/zilla](https://github.com/aklivity/zilla): Zilla API Gateway for event-driven architectures
 1. [riemann/riemann](https://github.com/riemann/riemann): A network event stream processing system, in Clojure.
+1. [eclectic-coding/rails_app](https://github.com/eclectic-coding/rails_app): A gem to bootstrap a new customized Rails application with a better development experience.
 
 <!--- For the convenience of future contributors, Please, do not remove the last line from the wiki! -->
 [**_Add your project here (click me!)_**](https://github.com/github-changelog-generator/github-changelog-generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
