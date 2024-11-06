@@ -97,6 +97,7 @@
 1. [aklivity/zilla](https://github.com/aklivity/zilla): Zilla API Gateway for event-driven architectures
 1. [riemann/riemann](https://github.com/riemann/riemann): A network event stream processing system, in Clojure.
 1. [eclectic-coding/rails_app](https://github.com/eclectic-coding/rails_app): A gem to bootstrap a new customized Rails application with a better development experience.
+1. [LottoPark](https://lottopark.com/): offers global lottery tickets and games online
 
 <!--- For the convenience of future contributors, Please, do not remove the last line from the wiki! -->
 [**_Add your project here (click me!)_**](https://github.com/github-changelog-generator/github-changelog-generator/wiki/Projects-using-Github-Changelog-Generator/_edit)
